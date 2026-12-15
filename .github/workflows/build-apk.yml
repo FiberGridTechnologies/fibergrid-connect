@@ -23,7 +23,7 @@ jobs:
       - name: Build web app
         run: npm run build
       - name: Generate Android project
-        run: npx cap add android
+        run: if [ ! -d android ]; then npx cap add android; else echo "Android project already exists; reusing it."; fi
       - name: Sync Android project
         run: npx cap sync android
       - name: Build debug APK
