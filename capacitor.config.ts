@@ -1,0 +1,1 @@
+import type { CapacitorConfig } from '@capacitor/cli'; const config: CapacitorConfig = { appId:'com.fibergrid.connect', appName:'FiberGrid Connect', webDir:'dist', bundledWebRuntime:false }; export default config;
