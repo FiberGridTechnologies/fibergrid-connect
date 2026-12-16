@@ -11,6 +11,8 @@
   "dependencies": {
     "@capacitor/android": "^7.6.11",
     "@capacitor/core": "^7.4.3",
+    "@capacitor/local-notifications": "^7.0.7",
+    "@capacitor/push-notifications": "^7.0.7",
     "@vitejs/plugin-react": "^4.3.4",
     "firebase": "^13.5.1",
     "lucide-react": "^0.468.0",

@@ -1,0 +1,3 @@
+Add this dependency to package.json dependencies:
+"firebase": "^11.0.0"
+Then run: npm install
