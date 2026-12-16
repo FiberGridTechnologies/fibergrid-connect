@@ -13,7 +13,7 @@ function App(){
  return <div className="app">
   <aside className={mobile?'sidebar open':'sidebar'}><div className="brand"><div className="brandmark"><img src="/brand/fibergrid-logo.png" alt="FiberGrid Technologies" /></div><div><b>FiberGrid</b><small>TECHNOLOGIES</small></div><button className="close" onClick={()=>setMobile(false)}><X/></button></div>
    <div className="workspace">WORKSPACE</div>{nav.map((n,i)=><button key={n} className={'nav '+(tab===n?'active':'')} onClick={()=>go(n)}>{[<Layers/>,<MapPinned/>,<Network/>,<ClipboardList/>,<Gauge/>][i]}<span>{n}</span>{tab===n&&<ChevronRight size={15}/>}</button>)}
-   <div className="sidebottom"><div className="demo"><ShieldCheck size={17}/><span><b>Demo workspace</b><small>Sample data only</small></span></div><a href="https://fibergrid-technologies.netlify.app" target="_blank" rel="noreferrer">FiberGrid website ↗</a></div>
+   <div className="sidebottom"><div className="demo"><ShieldCheck size={17}/><span><b>Demo workspace</b><small>Sample data only</small></span></div><a href="https://fibergridtechnologies.netlify.app" target="_blank" rel="noreferrer">FiberGrid website ↗</a></div>
   </aside>
   {mobile&&<div className="scrim" onClick={()=>setMobile(false)}/>}
   <main><header><button className="hamb" onClick={()=>setMobile(true)}><Menu/></button><div className="crumb">Workspace <span>/</span> <b>{tab}</b></div><div className="headerRight"><span className="online"><i/> Demo mode</span><div className="avatar"><img src="/brand/fibergrid-logo.png" alt="FiberGrid" /></div></div></header>
