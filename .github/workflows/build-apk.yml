@@ -26,6 +26,16 @@ jobs:
         run: rm -rf android && npx cap add android
       - name: Sync Android project
         run: npx cap sync android
+      - name: Apply FiberGrid launcher icon
+        run: |
+          for d in android/app/src/main/res/mipmap-*; do
+            [ -d "$d" ] || continue
+            case "$d" in *anydpi*) continue ;; esac
+            cp public/brand/app-icon.png "$d/ic_launcher.png"
+            cp public/brand/app-icon.png "$d/ic_launcher_round.png"
+            cp public/brand/app-icon.png "$d/ic_launcher_foreground.png"
+          done
+
       - name: Build debug APK
         working-directory: android
         run: ./gradlew assembleDebug
